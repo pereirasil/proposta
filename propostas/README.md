@@ -4,13 +4,13 @@ Repositório com projetos autorais de desenvolvimento web, criados para demonstr
 
  Projetos
 
-- "studio-institucional"
-- "barbearia-website"
-- "pizzaria-website"
-- "lanchonete-website"
-- "salao-beleza-website"
-- "restaurante-website"
-- "bar-e-eventos-website"
+- "salao"
+- "barbearia"
+- "pizzaria"
+- "lanche"
+- "cabelo"
+- "restaurante"
+- "encontrinho-point-bar"
 
  Tecnologias utilizadas
 
