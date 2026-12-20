@@ -2,7 +2,7 @@ Propostas de Sites
 
 Repositório com projetos web desenvolvidos para apresentação de propostas comerciais, demonstração de funcionalidades e soluções digitais para pequenos negócios.
 
-🛠️ Tecnologias utilizadas
+ Tecnologias utilizadas
 
 - HTML5: estrutura e organização das páginas.
 - CSS3: identidade visual, layouts responsivos, animações e efeitos visuais.
@@ -11,7 +11,7 @@ Repositório com projetos web desenvolvidos para apresentação de propostas com
 - Vercel: publicação e hospedagem dos projetos.
 - GitHub: versionamento e armazenamento do código-fonte.
 
-📂 Projetos disponíveis
+ Projetos disponíveis
 
 - "studio-fs"
 - "barbearia-do-bruno"
@@ -21,7 +21,7 @@ Repositório com projetos web desenvolvidos para apresentação de propostas com
 - "dandis-restaurante"
 - "encontrinho-point-bar"
 
-📌 Estrutura e desenvolvimento
+ Estrutura e desenvolvimento
 
 Todos os projetos foram desenvolvidos utilizando HTML5, CSS3 e JavaScript puro, sem utilização de frameworks ou bibliotecas de interface.
 
